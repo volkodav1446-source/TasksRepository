@@ -1,0 +1,14 @@
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\bin\Debug\net9.0\APT 1st Module HomeWork.exe
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\bin\Debug\net9.0\APT 1st Module HomeWork.deps.json
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\bin\Debug\net9.0\APT 1st Module HomeWork.runtimeconfig.json
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\bin\Debug\net9.0\APT 1st Module HomeWork.dll
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\bin\Debug\net9.0\APT 1st Module HomeWork.pdb
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\obj\Debug\net9.0\APT 1st Module HomeWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\obj\Debug\net9.0\APT 1st Module HomeWork.AssemblyInfoInputs.cache
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\obj\Debug\net9.0\APT 1st Module HomeWork.AssemblyInfo.cs
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\obj\Debug\net9.0\APT 1st Module HomeWork.csproj.CoreCompileInputs.cache
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\obj\Debug\net9.0\APT 1st Module HomeWork.dll
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\obj\Debug\net9.0\refint\APT 1st Module HomeWork.dll
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\obj\Debug\net9.0\APT 1st Module HomeWork.pdb
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\obj\Debug\net9.0\APT 1st Module HomeWork.genruntimeconfig.cache
+C:\Users\volko\New folder\1st Module\APT 1st Module HomeWork\APT 1st Module HomeWork\obj\Debug\net9.0\ref\APT 1st Module HomeWork.dll

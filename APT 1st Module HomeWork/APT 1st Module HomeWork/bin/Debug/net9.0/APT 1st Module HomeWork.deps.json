@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "APT 1st Module HomeWork/1.0.0": {
+        "runtime": {
+          "APT 1st Module HomeWork.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "APT 1st Module HomeWork/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
